@@ -1,0 +1,9 @@
+image: python:3.10
+
+tasks:
+  - init: pip install -r backend/requirements.txt
+    command: uvicorn backend.main:app --reload --port 8000
+
+ports:
+  - port: 8000
+    onOpen: open-preview
