@@ -1,0 +1,1 @@
+// WeatherSuggestions.jsx
